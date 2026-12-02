@@ -3,22 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lit &amp; Fit</title>
-<meta name="description" content="Latina-owned gym in La Habra, CA. Personal training, group classes, and a recovery room with red light sauna and Normatec compression. $25 drop-in.">
-<meta name="robots" content="noindex, nofollow">
+<title>Lit &amp; Fit | Gym, Personal Training &amp; Sauna Recovery in La Habra, CA</title>
+<meta name="description" content="Latina-owned gym in La Habra, CA. Personal training, group classes, and a recovery room with a red light sauna. $25 drop-in or $60 unlimited.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="geo.region" content="US-CA">
+<meta name="geo.placename" content="La Habra">
+<!-- SEO-TODO: once the live domain is known, add <link rel="canonical">, og:url, and make og:image / twitter:image absolute (https://yourdomain/img/og-image.jpg). Also add a Sitemap line to robots.txt. -->
 <meta name="theme-color" content="#0A0A0A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lit &amp; Fit">
 <meta property="og:title" content="Lit &amp; Fit | Personal Training, Group Classes &amp; Recovery Room in La Habra, CA">
 <meta property="og:description" content="Latina-owned gym in La Habra with personal training, group classes, and a recovery room featuring a red light sauna. Message us on Instagram.">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lit &amp; Fit script logo in white on sage green">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lit &amp; Fit | Personal Training &amp; Recovery Room in La Habra, CA">
 <meta name="twitter:description" content="Personal training, group classes, and a red light sauna recovery room in La Habra. Latina-owned.">
+<meta name="twitter:image" content="img/og-image.jpg">
+<meta name="twitter:image:alt" content="Lit &amp; Fit script logo in white on sage green">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ExerciseGym",
+  "@type": ["ExerciseGym", "HealthClub"],
   "name": "Lit & Fit",
   "alternateName": ["Lit Fit", "Lit&Fit", "lit.fit.gym"],
   "description": "Latina-owned gym in La Habra, California offering personal training, group classes, and a recovery room with a red light sauna, Hyperice Normatec compression sleeves, and a Hyperice massage gun.",
@@ -29,15 +38,23 @@
     "addressRegion": "CA",
     "addressCountry": "US"
   },
-  "areaServed": "La Habra, CA",
+  "slogan": "Train. Recover. Repeat.",
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=401+S+Harbor+Blvd+La+Habra+CA",
+  "areaServed": { "@type": "City", "name": "La Habra" },
+  "knowsAbout": ["Personal training", "Group fitness classes", "Red light sauna", "Compression recovery", "Sports recovery"],
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Red light sauna", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Hyperice Normatec compression sleeves", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Hyperice massage gun and massage ball", "value": true }
+  ],
   "sameAs": [
     "https://www.instagram.com/lit.fit.gym/",
     "https://www.instagram.com/cutesybootsy/",
     "https://www.instagram.com/ilianaxfitfeed/"
   ],
   "founder": [
-    { "@type": "Person", "name": "Marisol" },
-    { "@type": "Person", "name": "Iliana" }
+    { "@type": "Person", "name": "Marisol", "jobTitle": "Co-owner and trainer", "sameAs": "https://www.instagram.com/cutesybootsy/" },
+    { "@type": "Person", "name": "Iliana", "jobTitle": "Co-owner and trainer", "sameAs": "https://www.instagram.com/ilianaxfitfeed/" }
   ],
   "makesOffer": [
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Personal training" } },
@@ -58,7 +75,9 @@
     { "@type": "Question", "name": "Where is Lit & Fit?", "acceptedAnswer": { "@type": "Answer", "text": "In La Habra, California, at 401 S Harbor Blvd." } },
     { "@type": "Question", "name": "What is in the recovery room?", "acceptedAnswer": { "@type": "Answer", "text": "A red light sauna, Hyperice Normatec compression sleeves for the legs and hips, and a Hyperice massage gun and massage ball." } },
     { "@type": "Question", "name": "How much does the recovery room cost?", "acceptedAnswer": { "@type": "Answer", "text": "$25 for a single-day drop-in, or $60 per month for unlimited use." } },
-    { "@type": "Question", "name": "How do I reserve a recovery room session?", "acceptedAnswer": { "@type": "Answer", "text": "Message us on Instagram at @lit.fit.gym and tell us the day you would like to come in." } }
+    { "@type": "Question", "name": "How do I reserve a recovery room session?", "acceptedAnswer": { "@type": "Answer", "text": "Message us on Instagram at @lit.fit.gym and tell us the day you would like to come in." } },
+    { "@type": "Question", "name": "Is the recovery room safe for me?", "acceptedAnswer": { "@type": "Answer", "text": "Check with your doctor before using a sauna or compression devices if you have a medical condition or are pregnant." } },
+    { "@type": "Question", "name": "Can I combine the recovery room with training?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Many people train, then finish in the recovery room. Mention it when you message us." } }
   ]
 }
 </script>
@@ -557,7 +576,7 @@ footer a { text-underline-offset: 3px; display: inline-block; padding-block: 10p
         </div>
       </div>
       <div class="hero-photo">
-        <img src="img/duo.jpg" width="825" height="1078" fetchpriority="high" alt="Marisol and Iliana standing together in front of the Lit &amp; Fit neon sign and dumbbell racks">
+        <img src="img/marisol-and-iliana-lit-and-fit-gym.jpg" width="825" height="1078" fetchpriority="high" alt="Marisol and Iliana standing together in front of the Lit &amp; Fit neon sign and dumbbell racks">
       </div>
     </div>
   </section>
@@ -587,7 +606,7 @@ footer a { text-underline-offset: 3px; display: inline-block; padding-block: 10p
 
   <section class="hustle" aria-labelledby="hustle-title">
     <div class="wrap">
-      <img class="photo" src="img/hustle.jpg" width="1080" height="1100" loading="lazy" alt="Lit &amp; Fit neon sign above a wall window reading Pain is temporary. Hustle harder.">
+      <img class="photo" src="img/pain-is-temporary-hustle-harder.jpg" width="1080" height="1100" loading="lazy" alt="Lit &amp; Fit neon sign above a wall window reading Pain is temporary. Hustle harder.">
       <div>
         <img class="mark" src="img/logo-white-sm.png" width="400" height="241" loading="lazy" alt="">
         <h2 id="hustle-title">Pain is temporary. Hustle harder.</h2>
@@ -603,9 +622,9 @@ footer a { text-underline-offset: 3px; display: inline-block; padding-block: 10p
         <p>A space to make recovery part of your routine and support your overall wellness.</p>
       </div>
       <div class="gallery">
-        <img src="img/sauna.jpg" width="1080" height="1123" loading="lazy" alt="Inside the red light sauna with a lit ceiling panel, stone wall, and wooden bench">
-        <img src="img/normatec.jpg" width="1080" height="1105" loading="lazy" alt="Hyperice Normatec compression sleeves hanging on the recovery room wall">
-        <img src="img/chair.jpg" width="1080" height="1474" loading="lazy" alt="Reclining chair with a Hyperice headrest next to a plant in the recovery room">
+        <img src="img/red-light-sauna-recovery-room.jpg" width="1080" height="1123" loading="lazy" alt="Inside the red light sauna with a lit ceiling panel, stone wall, and wooden bench">
+        <img src="img/normatec-compression-sleeves.jpg" width="1080" height="1105" loading="lazy" alt="Hyperice Normatec compression sleeves hanging on the recovery room wall">
+        <img src="img/recovery-room-reclining-chair.jpg" width="1080" height="1474" loading="lazy" alt="Reclining chair with a Hyperice headrest next to a plant in the recovery room">
       </div>
       <div class="recovery-grid">
         <ul class="amenities" aria-label="What is in the recovery room">
@@ -667,14 +686,14 @@ footer a { text-underline-offset: 3px; display: inline-block; padding-block: 10p
       </div>
       <div class="trainers">
         <article class="trainer">
-          <img src="img/marisol.jpg" width="825" height="811" loading="lazy" alt="Marisol smiling in the Lit &amp; Fit gym in front of a Pain is temporary sign">
+          <img src="img/marisol-trainer.jpg" width="825" height="811" loading="lazy" alt="Marisol smiling in the Lit &amp; Fit gym in front of a Pain is temporary sign">
           <p class="role">Co-owner &amp; trainer</p>
           <h3>Marisol</h3>
           <p class="bio">Marisol co-owns Lit &amp; Fit with Iliana. Tell her what you want to work on and she will help you build a plan.</p>
           <a class="link" href="https://www.instagram.com/cutesybootsy/" target="_blank" rel="noopener">@cutesybootsy</a>
         </article>
         <article class="trainer">
-          <img src="img/iliana.jpg" width="784" height="1078" loading="lazy" alt="Iliana posing in blue workout gear under the Lit &amp; Fit neon sign">
+          <img src="img/iliana-trainer.jpg" width="784" height="1078" loading="lazy" alt="Iliana posing in blue workout gear under the Lit &amp; Fit neon sign">
           <p class="role">Co-owner &amp; trainer</p>
           <h3>Iliana</h3>
           <p class="bio">Iliana co-owns Lit &amp; Fit with Marisol. Reach out with your goals and she will help you get started.</p>
@@ -704,7 +723,7 @@ footer a { text-underline-offset: 3px; display: inline-block; padding-block: 10p
           <figcaption><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>Haili A. on Yelp</figcaption>
         </figure>
       </div>
-      <a class="btn" href="https://www.yelp.com/biz/lit-and-fit-la-habra" target="_blank" rel="noopener">Read all reviews on Yelp</a>
+      <a class="btn" href="https://www.yelp.com/biz/lit-and-fit-la-habra" target="_blank" rel="noopener">Read all Lit &amp; Fit reviews on Yelp</a>
     </div>
   </section>
 
@@ -737,7 +756,7 @@ footer a { text-underline-offset: 3px; display: inline-block; padding-block: 10p
 
 <footer>
   <div class="wrap">
-    <span>Lit &amp; Fit &middot; <a href="https://www.google.com/maps/search/?api=1&amp;query=401+S+Harbor+Blvd+La+Habra+CA" target="_blank" rel="noopener">401 S Harbor Blvd, La Habra, CA</a> &middot; Latina-owned</span>
+    <address style="font-style:normal">Lit &amp; Fit &middot; <a href="https://www.google.com/maps/search/?api=1&amp;query=401+S+Harbor+Blvd+La+Habra+CA" target="_blank" rel="noopener">401 S Harbor Blvd, La Habra, CA</a> &middot; Latina-owned</address>
     <span>Contact: Instagram @lit.fit.gym</span>
   </div>
 </footer>
